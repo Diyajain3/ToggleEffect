@@ -1,0 +1,40 @@
+/* Reset default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+   color: purple;
+  height: 100vh;
+  background: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  text-align: center;
+}
+
+header h1 {
+  margin: 10px;
+ 
+}
+header button{
+  margin: 20px;
+  font-size: large;
+  background-color: plum;
+  font-family: 'Times New Roman', Times, serif;
+  padding: 5px;
+  border-radius: 3px;
+}
+header button:hover{
+  background-color: rgb(239, 206, 239);
+}
+
+body.activedark{
+  background: black;
+  color: plum;
+}
